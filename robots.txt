@@ -1,0 +1,5 @@
+# الشفاللتبريدوالتكييف.com
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--mgbaadjc7apx4khxddaf0e8aga.com/sitemap.xml
